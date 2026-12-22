@@ -27,6 +27,7 @@
 - [Milestones](#milestones)
 - [The OS](#os)
 - [How to Run?](#run)
+- [License](#license)
 - [Acknowledgements](#acknowledgements)
 ---
 
@@ -401,6 +402,14 @@ Well well well.. now who have functional OS? But, we need MORE! Now, implement m
 > [!WARNING]  
 >
 > If you want keep the OS State after run and stop (Run only). Use `make run` to get the latest storage state :)
+
+---
+
+### License <a name="license"></a>
+
+Copyright (C) 2025 Team Loss. The code that the team wrote is licensed under the [GNU Affero General Public License v3.0 only](LICENSE).
+
+The starter kit of the course and the Bad Apple!! video data belong to their own authors, so this license does not cover them.
 
 ---
 
